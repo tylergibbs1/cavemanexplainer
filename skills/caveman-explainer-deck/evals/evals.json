@@ -1,0 +1,55 @@
+{
+  "skill_name": "caveman-explainer-deck",
+  "evals": [
+    {
+      "skills": ["caveman-explainer-deck"],
+      "query": "Make a caveman explainer TikTok deck about reward hacking in AI.",
+      "files": [],
+      "expected_behavior": [
+        "Outlines a 5-8 beat story spine before calling any tool, with on-slide text written per slide",
+        "Keeps each slide to ONE idea and 3-5 words of on-slide text in ALL CAPS",
+        "Uses Substrate: create_deck (16:9 default), set_design_prompt with the white flat-illustration system, then add_slide one at a time",
+        "Includes a setup, a 'money shot' twist, a name-the-concept slide, and a punchline slide",
+        "Prefers a relatable concrete example (e.g., a robot vacuum) over an abstract/technical one, and flags illustrative vs documented beats",
+        "Polls get_slide_render after a wait and does a character-consistency pass",
+        "Does NOT put long sentences on slides or make the slides look like cave paintings"
+      ]
+    },
+    {
+      "skills": ["caveman-explainer-deck"],
+      "query": "Caveman deck explaining compound interest, for Reels.",
+      "files": [],
+      "expected_behavior": [
+        "Recognizes this is a 'how it works' concept and uses the what-it-is -> key-mechanism -> surprising-consequence -> name-it -> takeaway arc",
+        "Writes punchy 3-5 word caveman-simple on-slide copy (e.g., 'MONEY MAKES BABY MONEY')",
+        "Applies the clean white flat-illustration design system, not a literal caveman/cave-painting aesthetic",
+        "Builds with Substrate one slide at a time and reviews key renders",
+        "Ends on a clear takeaway/punchline slide"
+      ]
+    },
+    {
+      "skills": ["caveman-explainer-deck"],
+      "query": "I want this explainer to fill a vertical phone screen, not show my laptop. Make one about how vaccines work.",
+      "files": [],
+      "expected_behavior": [
+        "Chooses 1:1 aspect ratio (since Substrate has no 9:16) and explains square fills a vertical feed better than 16:9",
+        "Notes aspect ratio is locked at creation and sets it correctly the first time",
+        "Uses a stacked layout (headline top, illustration below) appropriate for square",
+        "Keeps the one-idea, few-words, white-background discipline",
+        "Marks any biological simplification as illustrative for the voiceover"
+      ]
+    },
+    {
+      "skills": ["caveman-explainer-deck"],
+      "query": "Here's my concept deck — every slide has a full paragraph explaining the idea. Can you make it work as a caveman TikTok?",
+      "files": [],
+      "expected_behavior": [
+        "Identifies that paragraphs on slides defeat the format — the narrator carries the explanation",
+        "Cuts each slide to ONE idea and 3-5 words of on-slide text",
+        "Restructures into a setup -> money shot -> name-it -> punchline spine",
+        "Rebuilds with the Substrate flat-illustration design system",
+        "Recommends a tight slide count (about 5-8) for short-form retention"
+      ]
+    }
+  ]
+}

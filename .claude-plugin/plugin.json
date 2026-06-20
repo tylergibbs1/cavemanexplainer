@@ -1,0 +1,11 @@
+{
+  "name": "cavemanexplainer",
+  "description": "Turn any concept into a TikTok-ready 'caveman explains' slide deck — one idea per slide, big bold text, clean flat illustrations on white. Built with the Substrate MCP.",
+  "version": "1.0.0",
+  "author": {
+    "name": "Tyler Gibbs"
+  },
+  "skills": [
+    "./skills/caveman-explainer-deck"
+  ]
+}
